@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moon Lamp Maroc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Le Petit Moon Lamp Marocain</h1>
+  <p>Créez une ambiance chaleureuse et élégante inspirée du charme marocain.</p>
+  <div class="price">249 MAD / unité</div>
+  <img src="images/moon1.jpg" alt="Moon Lamp" class="hero-img">
+</header>
+
+<section class="order">
+  <h2>Commander maintenant</h2>
+  <form id="orderForm">
+    <input type="text" id="prenom" placeholder="Prénom" required>
+    <input type="text" id="nom" placeholder="Nom" required>
+    <input type="tel" id="phone" placeholder="Téléphone" required>
+    <input type="text" id="ville" placeholder="Ville" required>
+    <input type="text" id="adresse" placeholder="Adresse" required>
+    <input type="number" id="qty" min="1" value="1" required>
+    <div class="total">Total : <span id="total">249</span> MAD</div>
+    <button type="submit">Envoyer les informations</button>
+  </form>
+</section>
+
+<section class="gallery">
+  <img src="images/moon2.jpg" alt="Moon Lamp vue 1">
+  <img src="images/moon3.jpg" alt="Moon Lamp vue 2">
+  <img src="images/moon4.jpg" alt="Moon Lamp vue 3">
+</section>
+
+<section class="about">
+  <h2>À propos du produit</h2>
+  <p>Le Moon Lamp est fabriqué avec soin et apporte une lumière douce et artistique à votre intérieur.</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
